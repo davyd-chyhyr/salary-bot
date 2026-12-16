@@ -1,4 +1,5 @@
 .env
+salary.db
 *.db
 __pycache__/
 venv/

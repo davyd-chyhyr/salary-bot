@@ -1,4 +1,6 @@
-# Грошовик 💰
+# Грошовик (salary-bot) 💰
+
+[![tests](https://github.com/davyd-chyhyr/salary-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/davyd-chyhyr/salary-bot/actions/workflows/tests.yml)
 
 Особистий Telegram-бот для обліку змін і розрахунку зарплати: нічні години, неоплачуваний обід,
 місячний переробіток, податки, експорт у Excel.

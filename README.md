@@ -7,6 +7,17 @@
 
 Написаний на Python ([aiogram 3](https://docs.aiogram.dev/)), дані зберігає локально в SQLite.
 
+## Швидкий старт
+
+```powershell
+py -m venv venv
+.\venv\Scripts\python.exe -m pip install -r requirements.txt
+copy .env.example .env   # впиши BOT_TOKEN і MY_ID
+.\start.bat
+```
+
+Повна інструкція (як створити бота й дізнатися свій ID) — у розділі [Запуск на Windows](#запуск-на-windows).
+
 ## Скріншоти
 
 Усі суми на скріншотах тестові.
@@ -202,4 +213,5 @@ salary-bot/
 ├── .env.example         # шаблон налаштувань без значень
 └── .gitignore
 ```
+
 > Проєкт створено з Claude Code; вимоги, перевірку розрахунків і тестування виконував автор
